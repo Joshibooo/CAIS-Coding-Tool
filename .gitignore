@@ -198,4 +198,4 @@ $RECYCLE.BIN/
 *.lnk
 
 # Streamlit agent skills (environment-specific symlinks)
-.agents\skills/developing-with-streamlit/
+.agents/skills/developing-with-streamlit/
