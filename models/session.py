@@ -1,4 +1,4 @@
-from models.observation import observation
+from models.observation import Observation
 
 
 class CodingSession:
@@ -6,10 +6,13 @@ class CodingSession:
     def __init__(self):
         self.observations = []
 
-    def add_observation(self, observation):
+    def __len__(self):
+        return len(self.observations)
+
+    def add_observation(self, observation: Observation):
         self.observations.append(observation)
 
-    def remove_observation(self, index):
+    def remove_observation(self, index: int):
         self.observations.pop(index)
 
     def get_data(self):
