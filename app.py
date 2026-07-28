@@ -9,7 +9,7 @@ st.set_page_config(
 if "coding_session" not in st.session_state:
     st.session_state.coding_session = session.CodingSession()
 
-st.title("CAIS Coding tool")
+st.title("CAIS Coding Tool")
 
 with st.form("observation_form", clear_on_submit=True, enter_to_submit=False):
 
@@ -83,7 +83,7 @@ with st.form("observation_form", clear_on_submit=True, enter_to_submit=False):
     )
 
     # Form submit button
-    submitted = st.form_submit_button("Save instance")
+    submitted = st.form_submit_button("Save Instance")
 
 
 # This runs after the form has been submitted
